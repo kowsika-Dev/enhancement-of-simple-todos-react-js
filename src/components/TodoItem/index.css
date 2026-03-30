@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.delete-button {
+  border: 1px solid #ff0b37;
+  color: #ff0b37;
+  border-radius: 5px;
+  background-color: transparent;
+  padding: 5px;
+}
+
+.content {
+  color: #000000;
+  font-size: 20px;
+}
+
+.list-type {
+  list-style-type: none;
+}
+
+.list-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 50px;
+  margin-left: 50px;
+}
